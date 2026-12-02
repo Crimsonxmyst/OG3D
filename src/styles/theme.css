@@ -1,0 +1,69 @@
+/* ==========================================================================
+   theme.css — Opus Geeks OG site v2
+   Gradient brand colors, typography, motion tokens
+   ========================================================================== */
+
+:root {
+  /* ---- Core palette --------------------------------------------------- */
+  --ink: #05020a;
+  --ink-2: #0b0518;
+  --ink-3: #140a26;
+
+  /* Brand gradient: purple → cyan */
+  --brand-start: #623595;
+  --brand-mid: #4a2a7a;
+  --brand-end: #009ee1;
+  --brand-gradient: linear-gradient(90deg, var(--brand-start) 0%, var(--brand-mid) 50%, var(--brand-end) 100%);
+
+  --violet: #7b3cff;
+  --violet-bright: #ad86ff;
+  --violet-soft: #c9b0ff;
+  --violet-deep: #3a1370;
+  --violet-ink: #1c0b3a;
+  --cyan: #009ee1;
+  --cyan-bright: #33d4ff;
+  --magenta: #ff3d6e;
+  --magenta-soft: #ff7d9c;
+
+  --paper: #fbf8ff;
+  --paper-2: #f2ecff;
+  --paper-3: #e8deff;
+
+  /* ---- Text ----------------------------------------------------------- */
+  --text: #f4efff;
+  --text-muted: rgba(238, 231, 255, 0.62);
+  --text-subtle: rgba(238, 231, 255, 0.38);
+  --text-on-paper: #1b0c35;
+  --text-on-paper-muted: #5f4f7f;
+
+  /* ---- Lines / surfaces ---------------------------------------------- */
+  --line: rgba(180, 146, 255, 0.22);
+  --line-strong: rgba(190, 160, 255, 0.4);
+  --glass: rgba(16, 8, 32, 0.72);
+  --glass-strong: rgba(12, 5, 25, 0.9);
+
+  /* ---- Type ----------------------------------------------------------- */
+  --font-sans: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
+
+  /* ---- Motion --------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 620ms;
+
+  /* ---- Layout --------------------------------------------------------- */
+  --gutter: clamp(18px, 3vw, 44px);
+  --card-radius: clamp(14px, 1.4vw, 22px);
+  --topbar-h: clamp(54px, 7vh, 76px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+  }
+}
